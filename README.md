@@ -9,9 +9,10 @@ Determinar cuál de las cuatro tiendas de la cadena **Alura Store** debe vender 
 ## Estructura del Proyecto
 
 ```
-alura-store-analysis/
+
+Challenge-AluraStore-LATAM/
 │
-├── AluraStoreLatam_IzzatFalco.ipynb.ipynb    # Notebook principal con todo el análisis
+├── AluraStoreLatam_IzzatFalco.ipynb    # Notebook principal con todo el análisis
 ├── README.md                              # Este archivo
 └── data/                                  # Datos de las 4 tiendas (CSV)
     ├── tienda_1.csv
@@ -120,12 +121,12 @@ pip install pandas matplotlib jupyter
 1. Clona el repositorio:
 ```bash
 git clone <url-del-repositorio>
-cd alura-store-analysis
+cd  Challenge-AluraStore-LATAM
 ```
 
 2. Abre el notebook:
 ```bash
-jupyter notebook AluraStore_Analisis_Completo.ipynb
+jupyter notebook AluraStoreLatam_IzzatFalco.ipynb 
 ```
 
 3. Ejecuta todas las celdas secuencialmente
