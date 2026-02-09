@@ -11,7 +11,7 @@ Determinar cuál de las cuatro tiendas de la cadena **Alura Store** debe vender 
 ```
 alura-store-analysis/
 │
-├── AluraStore_Analisis_Completo.ipynb    # Notebook principal con todo el análisis
+├── AluraStoreLatam_IzzatFalco.ipynb.ipynb    # Notebook principal con todo el análisis
 ├── README.md                              # Este archivo
 └── data/                                  # Datos de las 4 tiendas (CSV)
     ├── tienda_1.csv
